@@ -1,0 +1,44 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Mon Jul 28 15:55:02 2025
+# Process ID         : 4064
+# Current directory  : E:/Xilinx_project/pwm_generator
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent11580 E:\Xilinx_project\pwm_generator\pwm_generator.xpr
+# Log file           : E:/Xilinx_project/pwm_generator/vivado.log
+# Journal file       : E:/Xilinx_project/pwm_generator\vivado.jou
+# Running On         : DESKTOP-BEQKE54
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 19045
+# Processor Detail   : AMD Ryzen 3 3300U with Radeon Vega Mobile Gfx  
+# CPU Frequency      : 2096 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 4
+# Host memory        : 3667 MB
+# Swap memory        : 3817 MB
+# Total Virtual      : 7485 MB
+# Available Virtual  : 2318 MB
+#-----------------------------------------------------------
+start_gui
+open_project E:/Xilinx_project/pwm_generator/pwm_generator.xpr
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'E:/Xilinx_project/pwm_generator/pwm_generator.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2024.2/data/ip'.
+open_project: Time (s): cpu = 00:00:17 ; elapsed = 00:00:10 . Memory (MB): peak = 1183.809 ; gain = 74.285
+update_compile_order -fileset sources_1
+close_project
+open_project D:/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2024.2/data/ip'.
+open_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:06 . Memory (MB): peak = 1236.543 ; gain = 27.219
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Mon Jul 28 16:15:38 2025...
